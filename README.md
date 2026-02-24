@@ -6,7 +6,7 @@ A Machine Learning web application that detects whether a message is **Spam** or
 
 ## 🚀 Live Demo
 
-https://your-streamlit-link.streamlit.app
+https://spam-classifier-gobptbmkwhkkxsntb4fmea.streamlit.app/
 
 ---
 
